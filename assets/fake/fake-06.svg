@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" rx="36" fill="#f3e7db"/>
+  <rect x="20" y="20" width="280" height="280" rx="28" fill="#ffe8af"/>
+  <path d="M98 130c0-34 30-62 62-62 42 0 72 26 72 62 0 10-2 22-8 30H104c-4-8-6-20-6-30z" fill="#171311"/>
+  <path d="M74 258c18-30 46-62 86-62s68 32 86 62" fill="#171311"/>
+  <text x="160" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#9b7c3e">FAKE 06</text>
+</svg>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>히든동훈</title>
+    <meta
+      name="description"
+      content="0.1초 동안만 보이는 실루엣으로 동훈을 맞히는 모바일 웹 미니게임"
+    />
+    <link rel="stylesheet" href="./style.css?v=20260506-9" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">MOBILE WEB MINI GAME</p>
+        <h1>히든동훈</h1>
+        <p class="hero-copy">
+          실루엣은 0.1초만 보입니다. 기억해서 진짜 동훈인지 맞혀보세요.
+        </p>
+      </header>
+
+      <main class="game-panel">
+        <section class="status-bar">
+          <div>
+            <span class="status-label">라운드</span>
+            <strong id="round-text">0 / 10</strong>
+          </div>
+          <div>
+            <span class="status-label">정답</span>
+            <strong id="score-text">0</strong>
+          </div>
+        </section>
+
+        <section class="prompt-card">
+          <span class="prompt-badge">ROUND</span>
+          <h2 id="question-text">시작 버튼을 누르면 게임이 시작됩니다.</h2>
+          <p id="guide-text" class="prompt-hint">
+            각 라운드마다 실루엣이 0.1초 동안 나타난 뒤 선택 버튼이 열립니다.
+          </p>
+        </section>
+
+        <section class="silhouette-card">
+          <img id="silhouette-image" class="silhouette-image" alt="실루엣 이미지" />
+          <div id="silhouette-cover" class="silhouette-cover">
+            <p>0.1초 후 선택</p>
+          </div>
+        </section>
+
+        <section id="action-buttons" class="action-buttons" hidden>
+          <button id="yes-button" class="choice-button" type="button">
+            동훈이일걸
+          </button>
+          <button id="no-button" class="choice-button secondary" type="button">
+            동훈아닐걸
+          </button>
+        </section>
+
+        <section id="feedback-card" class="feedback-card">
+          <p id="feedback-title" class="feedback-title">대기 중</p>
+          <p id="feedback-text" class="feedback-text">
+            게임을 시작하면 첫 번째 실루엣이 보입니다.
+          </p>
+        </section>
+
+        <section id="result-card" class="result-card" hidden>
+          <h2>최종 결과</h2>
+          <p id="result-score" class="result-score"></p>
+          <p id="result-rate" class="result-rate"></p>
+          <p id="result-grade" class="result-grade"></p>
+        </section>
+
+        <button id="start-button" class="primary-button" type="button">
+          시작하기
+        </button>
+        <button id="next-button" class="primary-button" type="button" hidden>
+          다음 라운드
+        </button>
+        <button id="restart-button" class="primary-button" type="button" hidden>
+          다시 하기
+        </button>
+      </main>
+    </div>
+
+    <script src="./data/questions.js?v=20260506-9"></script>
+    <script src="./main.js?v=20260506-9"></script>
+  </body>
+</html>
